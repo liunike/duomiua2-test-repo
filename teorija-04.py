@@ -1,1 +1,1 @@
-print("Papildoma")
+print("Papildomas")
